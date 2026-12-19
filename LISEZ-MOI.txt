@@ -1,0 +1,52 @@
+PROJET WEB — CENTRE DE PRIÈRE ET D'ÉVANGÉLISATION ROCHER DES SIÈCLES (CPERS)
+
+CONTENU
+- index.html : page d'accueil
+- apropos.html : histoire, mission, vision et objectif
+- activites.html : activités du groupe
+- membres.html : comité et liste des membres fournis
+- contact.html : coordonnées et formulaire WhatsApp
+- espace-membre.html : inscription et connexion
+- css/style.css : design responsive de toutes les pages
+- js/main.js : menu mobile, année du pied de page et formulaire WhatsApp
+- js/firebase-config.js : configuration Firebase à compléter
+- js/auth.js : inscription/connexion Firebase Authentication
+
+OUVRIR LE PROJET DANS VS CODE
+1. Décompresse le dossier cpers-webapp.
+2. Dans VS Code, ouvre le dossier cpers-webapp (Fichier > Ouvrir le dossier).
+3. Installe l'extension "Live Server" si elle n'est pas déjà installée.
+4. Clique droit sur index.html > Open with Live Server.
+
+ACTIVER LES VRAIS COMPTES MEMBRES (IMPORTANT)
+L'espace membre utilise Firebase Authentication. Sans configuration Firebase, les pages publiques fonctionnent, mais l'inscription et la connexion affichent un message expliquant qu'il faut configurer Firebase.
+
+1. Va sur https://console.firebase.google.com/ et crée un projet (par exemple CPERS).
+2. Dans le projet, ajoute une application Web (icône </>).
+3. Copie l'objet firebaseConfig fourni par Firebase dans js/firebase-config.js, en remplaçant les valeurs REMPLACE_PAR_...
+4. Dans Firebase Console > Authentication > Sign-in method, active "Email/Password".
+5. Dans Authentication > Settings > Authorized domains, ajoute le domaine de ton site lorsque tu le publieras.
+6. Recharge le site avec Live Server et teste la création d'un compte.
+
+SÉCURITÉ
+- Les comptes sont gérés par Firebase Authentication; aucun mot de passe n'est enregistré dans le code du site.
+- Le numéro de téléphone saisi à l'inscription est conservé uniquement dans le navigateur du membre dans cette première version. Il n'est pas envoyé dans une base de données.
+- Pour gérer une liste officielle des membres depuis un tableau d'administration, il faudra ajouter Firestore et des règles de sécurité adaptées.
+- Ne publie jamais les mots de passe ou les clés privées. La configuration Firebase Web est prévue pour être utilisée côté navigateur; sécurise les données avec les règles Firebase.
+
+WHATSAPP
+Le bouton WhatsApp utilise le numéro fourni "34 13 15 72", avec l'indicatif d'Haïti : +509 3413 1572.
+Lien utilisé : https://wa.me/50934131572
+Vérifie que ce numéro est bien celui du compte WhatsApp officiel avant publication.
+
+COORDONNÉES UTILISÉES
+Adresse : #232, avenue Magloire Ambroise (entre rue Cameau et ruelle Alerte), Port-au-Prince, Haïti.
+Téléphones : +509 3161 7121 / +509 3606 9869 / +509 3645 8392.
+Email : equipeevangelisationmondial@gmail.com.
+
+À PERSONNALISER AVANT PUBLICATION
+- Remplacer les images de démonstration par les photos officielles du groupe, de ses réunions et de ses responsables.
+- Ajouter le logo officiel CPERS si le groupe en possède un.
+- Confirmer les horaires, lieux et dates des réunions avant de les publier. Le site ne présente pas d'horaires inventés.
+- Vérifier l'orthographe officielle de tous les noms des membres et responsables.
+- Vérifier le numéro WhatsApp et les coordonnées.
